@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gianluca Santoro</title>
+    <style>
+        header {
+            font-size: x-large;
+            color: azure;
+        }
+
+        * {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+
+        .card {
+            background-color: rgb(126, 126, 126);
+            border: 10px solid rgb(37, 36, 36);
+            border-radius: 10px;
+            padding: 30px;
+            margin: 60px;
+            transition: all 0.25s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+            background-color: rgb(56, 56, 56);
+            cursor: pointer;
+        }
+
+        .card:active {
+            transform: scale(0.97);
+            background-color: #272727;
+        }
+
+        .trabajo-card {
+            background-color: rgb(126, 126, 126);
+            border: 10px solid rgb(37, 36, 36);
+            border-radius: 10px;
+            padding: 15px;
+            margin: 10px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .trabajo-card:hover {
+            transform: scale(1.02);
+            background-color: rgb(56, 56, 56);
+        }
+
+        .trabajo-card:active {
+            transform: scale(0.97);
+            background-color: #272727;
+        }
+
+        body {
+            background-color: rgb(31, 31, 31);
+            zoom: 80%;
+        }
+
+        .imagen-circular {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 10px solid #414141;
+        }
+
+        button {
+            background-color: #606060;
+            border: 2px solid #7e7e7e;
+            border-radius: 10px;
+            font-size: 1.2rem;
+            color: #f1f1f1;
+            padding: 10px 25px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            font-family: "Poppins", sans-serif;
+        }
+
+        button:hover {
+            background-color: #808080;
+            border-color: #a0a0a0;
+            transform: scale(1.05);
+        }
+
+        button:active {
+            transform: scale(0.97);
+            background-color: #505050;
+        }
+
+        h1,
+        h2
+         {
+            color: aliceblue;
+        }
+        h6 {
+             color: aliceblue;
+            font-size: x-large;
+        }
+
+        .trabajo-img {
+            border: 10px solid rgb(126, 126, 126);
+            border-radius: 10px;
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .trabajos-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .trabajo-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        #texto123 {
+            font-size: smaller;
+        }
+        .imagem-foto {
+            background-color: rgb(126, 126, 126);
+            border: 10px solid rgb(37, 36, 36);
+            padding: 15px;
+            margin: 10px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            width: fit-content;
+            height: fit-content;
+            object-fit: cover;
+            justify-self: end;
+            display: flex;
+        }
+        .card-foto {
+            display: flex;
+            gap: 1rem;
+
+        }
+        .copyright {
+            color: aliceblue;
+            font-size:medium;
+            background-color: rgb(126, 126, 126);
+            border: 5px solid rgb(37, 36, 36);
+            padding: 15px;
+            margin: 10px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            width: fit-content;
+            height: fit-content;
+            
+            
+        }
+    </style>
+
+</head>
+<body>
+    <form>
+    <center>
+        <header><h1>Gianluca Santoro</h1></header>
+        <img src="img/download.jpg" class="imagen-circular">
+    </center>
+    <div class="card">
+    <center><h1>Sobre mi:</h1></center>
+    <h2>🇧🇷 Português (Brasil):
+        Meu nome é Gianluca Santoro, tenho 16 anos e cresci em Caracas, Venezuela, em uma família de origem italiana. 
+        Desde muito jovem, sempre estive em contato com o mundo da informática, algo que se tornou parte natural da minha vida.
+         Tenho familiares que trabalham em diferentes áreas da tecnologia, o que despertou ainda mais meu interesse e curiosidade 
+         em compreender como tudo funciona por trás das telas. Com o passar dos anos, desenvolvi uma forte conexão com a programação,
+          vendo nela uma forma de criar, resolver problemas e transformar ideias em realidade. Atualmente, busco expandir meus 
+          conhecimentos e me aperfeiçoar na área, aprendendo novas linguagens, conceitos e técnicas que me permitam construir um
+           futuro sólido dentro da tecnologia.</h2>
+        <br>
+    <h2>
+        🇪🇸 Español:
+        Mi nombre es Gianluca Santoro, tengo 16 años y crecí en Caracas, Venezuela, dentro de una familia de raíces italianas. 
+        Desde muy pequeño he tenido un estrecho contacto con la informática, un entorno que siempre me ha fascinado. Cuento 
+        con familiares dedicados a la tecnología en distintos campos, lo que me ha inspirado a seguir ese mismo camino y a desarrollar
+        un interés genuino por comprender y crear mediante la programación. Con el tiempo, descubrí en la programación una forma 
+        de expresar mi curiosidad y creatividad, además de un medio para construir soluciones reales a través de la lógica y el
+        aprendizaje constante. Hoy en día busco seguir perfeccionando mis conocimientos y crecer como futuro profesional en el 
+        área tecnológica.
+    </h2>
+    <br>
+    <h2>
+        🇺🇸 English:
+        My name is Gianluca Santoro, I am 16 years old and grew up in Caracas, Venezuela, in an Italian family.
+         From an early age, I’ve always been surrounded by computers and technology, which became a natural part
+          of my life. I come from a family with professionals dedicated to different fields of informatics, 
+          and their influence has deeply inspired me to understand how technology works behind the scenes.
+        Over the years, I developed a strong connection with programming, seeing it as a way to create, 
+        solve problems, and turn ideas into reality. Today, I’m focused on expanding my knowledge and 
+        refining my skills to build a solid and meaningful future in the world of technology.
+    </h2>
+   </div>
+   
+    <div class="card">
+        <center>
+            <h1>Trabajos realizados:</h1>
+            <div class="trabajos-container">
+                <div class="trabajo-item">
+                    <div class="trabajo-card">
+                        <h2>Calculadora</h2>
+                        <img src="img/Screenshot_17.png" alt="Proyecto Calculadora" class="trabajo-img">
+                        <h2 id="texto123">Una calculadora creada con HTML, <br>
+                            CSS y JavaScript que permite realizar operaciones <br>
+                            básicas como suma, resta, multiplicación y división de <br>
+                            forma rápida y visual desde el navegador.</h2>
+                    </div>
+                </div>
+                <div class="trabajo-item">
+                    <div class="trabajo-card">
+                        <h2>Menu con API de perros</h2>
+                        <img src="img/Screenshot_18.png" alt="Proyecto Menu con API de perros" class="trabajo-img">
+                        <h2 id="texto123">Un sitio web interactivo que utiliza <br>
+                            la DogAPI para mostrar imágenes, razas y datos <br>
+                             curiosos de perros. Incluye funciones avanzadas <br>
+                             como búsqueda por raza, filtrado y carga dinámica <br>
+                             de imágenes.contenido con JavaScript.</h2>
+                    </div>
+                </div>
+                <div class="trabajo-item">
+                    <div class="trabajo-card">
+                        <h2>Aplicacion fitness</h2>
+                        <img src="img/Screenshot_19.png" alt="Proyecto Aplicacion fitness" class="trabajo-img">
+                        <h2 id="texto123">Una aplicación desarrollada en Python <br>
+                            que ayuda a los usuarios a registrar entre-<br>
+                            namientos, calcular calorías y hacer seguimiento <br>
+                            del progreso físico de manera simple y automatizada.</h2>
+                    </div>
+                </div>
+            </div>
+        </center>
+    </div>
+    <div class="card">
+            <center><h1>Mis Metas</h1></center>
+            <div class="card-foto">
+            <h2>🇧🇷 Português (Brasil):
+                Meu objetivo a curto prazo como programador é conquistar um trabalho remoto que me permita estudar em duas 
+                instituições ao mesmo tempo e ainda cumprir com os horários e responsabilidades de um emprego formal.
+                 Atualmente estou cursando Informática para Internet no SESI SENAI São José, em Santa Catarina, e busco
+                  novas experiências profissionais, já que até o momento minha vivência se limita ao ambiente acadêmico.
+                   Tenho conhecimentos em edição de vídeo amadora, HTML, CSS e JavaScript voltado ao front-end, além 
+                  de estudar remotamente o Assembly para compreender melhor o funcionamento interno dos sistemas e fortalecer
+                   minha lógica de programação. A longo prazo, aspiro ir muito além: desenvolver meus próprios projetos, 
+                   dominar novas linguagens e construir uma carreira sólida que una criatividade, conhecimento técnico e 
+                   impacto real na área da tecnologia.
+                    <br>
+                    <br>
+                    <br>
+                    🇪🇸 Español:
+                Mi objetivo a corto plazo como programador es conseguir un trabajo remoto que me permita estudiar en dos
+                 instituciones simultáneamente y cumplir con los horarios y responsabilidades de un empleo formal.
+                  Actualmente curso Informática para Internet en el SESI SENAI São José, en Santa Catarina, y busco 
+                  adquirir nuevas experiencias profesionales, ya que por ahora mi trayectoria se ha limitado al 
+                  ámbito académico. Poseo conocimientos en edición de video amateur, HTML, CSS y JavaScript orientado
+                   al front-end, además de estudiar de forma remota el lenguaje Assembly para comprender mejor el 
+                   funcionamiento interno de los sistemas y fortalecer mi lógica como desarrollador. A largo plazo,
+                    aspiro a mucho más: desarrollar mis propios proyectos, dominar nuevas tecnologías y construir 
+                    una carrera sólida que combine creatividad, técnica y un impacto positivo en el mundo de la tecnología.
+                </h2>
+
+                <div class="imagem-foto">
+                    <img src="img/jakshdkasjd.png" alt="" width="500px" height="500px">
+                </div>
+                
+            </div>
+            <br>
+            <h2>
+                🇺🇸 English:
+                My short-term goal as a programmer is to obtain a remote job that allows me to study at two institutions 
+                simultaneously while fulfilling the schedules and responsibilities of a formal position. I am currently
+                 studying Internet Informatics at SESI SENAI São José in Santa Catarina, and I’m seeking new professional 
+                 experiences since, so far, my background has been limited to the academic environment. I have knowledge
+                  in amateur video editing, HTML, CSS, and basic front-end JavaScript, and I’m also studying Assembly 
+                  remotely to better understand how systems work internally and to strengthen my logical thinking.
+                   In the long term, I aspire to achieve much more: develop my own projects, master new technologies,
+                    and build a strong career that combines creativity, technical skill, and meaningful impact in the
+                     field of technology.
+            </h2>
+            </div>
+            <div class="card">
+            <h1>sdfg   </h1>
+            </div>
+
+    <center>
+        <button onclick="window.open('https://wa.me/+5548988371546', '_blank')">WhatsApp</button>
+        <button onclick="window.open('https://github.com/GianlucaDevSantoro')">GitHub</button>
+        <button onclick="window.open('mailto:gianluceca@gmail.com')">Email</button>
+        <button onclick="window.open('https://www.linkedin.com/in/TU_PERFIL', '_blank')">LinkedIn</button>
+        <br>
+        <br>
+        <br>
+        <h6 class="copyright" style="position: fixed; bottom: 0; left: 0; width: 100%; text-align: center; margin: 0;">Todos los derechos reservados © Gianluca Santoro</h6>
+        <br>
+        <br>
+        <br>
+
+    </center>
+</body> 
+</html>
